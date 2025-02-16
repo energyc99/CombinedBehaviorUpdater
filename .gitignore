@@ -1,0 +1,8 @@
+.idea
+packages
+*.DotSettings.user
+App.config
+bin
+obj
+*.log
+*.userprefs
