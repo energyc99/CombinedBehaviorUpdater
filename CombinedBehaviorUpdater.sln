@@ -1,0 +1,19 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CombinedBehaviorUpdater", "CombinedBehaviorUpdater\CombinedBehaviorUpdater.csproj", "{DF596324-3DF4-40B2-B4B6-9F29812018B0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+		MO2|Any CPU = MO2|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DF596324-3DF4-40B2-B4B6-9F29812018B0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DF596324-3DF4-40B2-B4B6-9F29812018B0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DF596324-3DF4-40B2-B4B6-9F29812018B0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DF596324-3DF4-40B2-B4B6-9F29812018B0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DF596324-3DF4-40B2-B4B6-9F29812018B0}.MO2|Any CPU.ActiveCfg = MO2|Any CPU
+		{DF596324-3DF4-40B2-B4B6-9F29812018B0}.MO2|Any CPU.Build.0 = MO2|Any CPU
+	EndGlobalSection
+EndGlobal

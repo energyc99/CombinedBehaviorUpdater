@@ -1,8 +1,5 @@
-.idea
-packages
-*.DotSettings.user
-App.config
-bin
-obj
-*.log
-*.userprefs
+/.idea
+/packages
+/CombinedBehaviorUpdater/bin
+/CombinedBehaviorUpdater/obj
+/CombinedBehaviorUpdater/CombinedBehaviorUpdater.log
