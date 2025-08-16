@@ -33,9 +33,6 @@
         <ErrorReport>prompt</ErrorReport>
         <WarningLevel>4</WarningLevel>
     </PropertyGroup>
-    <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'MO2|AnyCPU' ">
-      <OutputPath>D:\ModOrganizer\Skyrim Special Edition (117)\mods\Combined Behavior Updater\Combined Behavior Updater\</OutputPath>
-    </PropertyGroup>
     <ItemGroup>
         <Reference Include="Accessibility" />
         <Reference Include="FlaUI.Core, Version=4.0.0.0, Culture=neutral, processorArchitecture=MSIL">
